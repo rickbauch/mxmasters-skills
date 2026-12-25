@@ -17,6 +17,7 @@ Todas as instruções abaixo são escritas em português do Brasil (PT-BR) nativ
 | [`ptbr-human-editor`](./skills/ptbr-human-editor/) | Escrita e Conteúdo | Nível 1 — `TEXTO-PURO` | 68 / 1.063 tokens (Leve) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/revisor-humano-pt-br/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/ptbr-human-editor-v1.0.0) |
 | [`seo-geo-article-brief`](./skills/seo-geo-article-brief/) | Marketing e SEO | Nível 1 — `TEXTO-PURO` | 72 / 1.599 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/gerador-briefing-seo-geo/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/seo-geo-article-brief-v1.0.0) |
 | [`meeting-minutes-action-plan`](./skills/meeting-minutes-action-plan/) | Negócios e Operações | Nível 1 — `TEXTO-PURO` | 74 / 1.329 tokens (Leve) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/ata-reuniao-plano-acao/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/meeting-minutes-action-plan-v1.0.0) |
+| [`security-code-review-checklist`](./skills/security-code-review-checklist/) | Código e Automação | Nível 1 — `TEXTO-PURO` | 81 / 1.956 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/checklist-code-review-seguranca/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/security-code-review-checklist-v1.0.0) |
 
 ---
 
@@ -86,7 +87,11 @@ mxmasters-skills/
     │   ├── SKILL.md
     │   ├── LICENSE
     │   └── README.md
-    └── meeting-minutes-action-plan/
+    ├── meeting-minutes-action-plan/
+    │   ├── SKILL.md
+    │   ├── LICENSE
+    │   └── README.md
+    └── security-code-review-checklist/
         ├── SKILL.md
         ├── LICENSE
         └── README.md
