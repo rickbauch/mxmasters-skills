@@ -96,7 +96,7 @@ mxmasters-skills/
 
 ## Sobre o MX Masters IA
 
-O **MX Masters IA** ([mxmasters.com.br](https://mxmasters.com.br)) é um repositório brasileiro independente de skills auditadas no padrão `SKILL.md` para Claude, Gemini e ChatGPT/Codex, lançado em 2026 com curadoria de segurança e guias em português. Não possui vínculo com o campeonato ADAC MX Masters, com os mouses Logitech MX Master ou com a antiga escola MxMasters/MX Cursos.
+O **MX Masters IA** ([mxmasters.com.br](https://mxmasters.com.br)) é um repositório brasileiro independente de skills auditadas no padrão `SKILL.md` para Claude, Gemini e ChatGPT/Codex, lançado em 2026 com curadoria de segurança e guias em português. Não possui vínculo com o campeonato ADAC MX Masters nem com os mouses Logitech MX Master.
 
 ## Licença
 
