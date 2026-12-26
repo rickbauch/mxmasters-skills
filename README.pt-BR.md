@@ -8,7 +8,7 @@ Cada skill publicada aqui passa por revisão linha a linha antes da release. Voc
 
 ---
 
-## Skills Publicadas (Onda 1)
+## Skills Publicadas
 
 Todas as instruções abaixo são escritas em português do Brasil (PT-BR) nativo, mantendo o campo técnico `name` em inglês `kebab-case` ASCII para compatibilidade entre sistemas operacionais e CLIs.
 
@@ -20,6 +20,7 @@ Todas as instruções abaixo são escritas em português do Brasil (PT-BR) nativ
 | [`security-code-review-checklist`](./skills/security-code-review-checklist/) | Código e Automação | Nível 1 — `TEXTO-PURO` | 81 / 1.956 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/checklist-code-review-seguranca/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/security-code-review-checklist-v1.0.0) |
 | [`spreadsheet-cleaner-analyst`](./skills/spreadsheet-cleaner-analyst/) | Dados e Documentos | Nível 1 — `TEXTO-PURO` | 79 / 1.570 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/analisador-limpador-planilhas/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/spreadsheet-cleaner-analyst-v1.0.0) |
 | [`scientific-paper-synthesizer`](./skills/scientific-paper-synthesizer/) | Estudos e Pesquisa | Nível 1 — `TEXTO-PURO` | 81 / 1.606 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/sintetizador-artigos-cientificos/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/scientific-paper-synthesizer-v1.0.0) |
+| [`brand-voice-enforcer`](./skills/brand-voice-enforcer/) | Escrita e Conteúdo | Nível 1 — `TEXTO-PURO` | 77 / 1.565 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/guia-tom-voz-estilo-marca/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/brand-voice-enforcer-v1.0.0) |
 
 ---
 
@@ -101,7 +102,11 @@ mxmasters-skills/
     │   ├── SKILL.md
     │   ├── LICENSE
     │   └── README.md
-    └── scientific-paper-synthesizer/
+    ├── scientific-paper-synthesizer/
+    │   ├── SKILL.md
+    │   ├── LICENSE
+    │   └── README.md
+    └── brand-voice-enforcer/
         ├── SKILL.md
         ├── LICENSE
         └── README.md
