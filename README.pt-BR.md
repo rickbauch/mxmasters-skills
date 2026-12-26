@@ -18,6 +18,7 @@ Todas as instruções abaixo são escritas em português do Brasil (PT-BR) nativ
 | [`seo-geo-article-brief`](./skills/seo-geo-article-brief/) | Marketing e SEO | Nível 1 — `TEXTO-PURO` | 72 / 1.599 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/gerador-briefing-seo-geo/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/seo-geo-article-brief-v1.0.0) |
 | [`meeting-minutes-action-plan`](./skills/meeting-minutes-action-plan/) | Negócios e Operações | Nível 1 — `TEXTO-PURO` | 74 / 1.329 tokens (Leve) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/ata-reuniao-plano-acao/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/meeting-minutes-action-plan-v1.0.0) |
 | [`security-code-review-checklist`](./skills/security-code-review-checklist/) | Código e Automação | Nível 1 — `TEXTO-PURO` | 81 / 1.956 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/checklist-code-review-seguranca/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/security-code-review-checklist-v1.0.0) |
+| [`spreadsheet-cleaner-analyst`](./skills/spreadsheet-cleaner-analyst/) | Dados e Documentos | Nível 1 — `TEXTO-PURO` | 79 / 1.570 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/analisador-limpador-planilhas/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/spreadsheet-cleaner-analyst-v1.0.0) |
 
 ---
 
@@ -91,7 +92,11 @@ mxmasters-skills/
     │   ├── SKILL.md
     │   ├── LICENSE
     │   └── README.md
-    └── security-code-review-checklist/
+    ├── security-code-review-checklist/
+    │   ├── SKILL.md
+    │   ├── LICENSE
+    │   └── README.md
+    └── spreadsheet-cleaner-analyst/
         ├── SKILL.md
         ├── LICENSE
         └── README.md
