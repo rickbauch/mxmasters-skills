@@ -19,6 +19,7 @@ All skills below are authored in native Brazilian Portuguese (PT-BR) with ASCII 
 | [`meeting-minutes-action-plan`](./skills/meeting-minutes-action-plan/) | Business & Operations | Level 1 — `TEXTO-PURO` | 74 / 1,329 tokens (Light) | `v1.0.0` | [Catalog](https://mxmasters.com.br/skill/ata-reuniao-plano-acao/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/meeting-minutes-action-plan-v1.0.0) |
 | [`security-code-review-checklist`](./skills/security-code-review-checklist/) | Code & Automation | Level 1 — `TEXTO-PURO` | 81 / 1,956 tokens (Light / Moderate) | `v1.0.0` | [Catalog](https://mxmasters.com.br/skill/checklist-code-review-seguranca/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/security-code-review-checklist-v1.0.0) |
 | [`spreadsheet-cleaner-analyst`](./skills/spreadsheet-cleaner-analyst/) | Data & Documents | Level 1 — `TEXTO-PURO` | 79 / 1,570 tokens (Light / Moderate) | `v1.0.0` | [Catalog](https://mxmasters.com.br/skill/analisador-limpador-planilhas/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/spreadsheet-cleaner-analyst-v1.0.0) |
+| [`scientific-paper-synthesizer`](./skills/scientific-paper-synthesizer/) | Study & Research | Level 1 — `TEXTO-PURO` | 81 / 1,606 tokens (Light / Moderate) | `v1.0.0` | [Catalog](https://mxmasters.com.br/skill/sintetizador-artigos-cientificos/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/scientific-paper-synthesizer-v1.0.0) |
 
 ---
 
@@ -96,7 +97,11 @@ mxmasters-skills/
     │   ├── SKILL.md
     │   ├── LICENSE
     │   └── README.md
-    └── spreadsheet-cleaner-analyst/
+    ├── spreadsheet-cleaner-analyst/
+    │   ├── SKILL.md
+    │   ├── LICENSE
+    │   └── README.md
+    └── scientific-paper-synthesizer/
         ├── SKILL.md
         ├── LICENSE
         └── README.md
