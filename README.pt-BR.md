@@ -24,6 +24,7 @@ Todas as instruções abaixo são escritas em português do Brasil (PT-BR) nativ
 | [`landing-page-copy-audit`](./skills/landing-page-copy-audit/) | Marketing e SEO | Nível 1 — `TEXTO-PURO` | 75 / 1.532 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/auditor-copy-landing-page/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/landing-page-copy-audit-v1.0.0) |
 | [`dated-video-scriptwriter`](./skills/dated-video-scriptwriter/) | Escrita e Conteúdo | Nível 1 — `TEXTO-PURO` | 79 / 1.824 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/roteirista-videos-curtos-youtube/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/dated-video-scriptwriter-v1.0.0) |
 | [`spaced-study-flashcards`](./skills/spaced-study-flashcards/) | Estudos e Pesquisa | Nível 1 — `TEXTO-PURO` | 81 / 1.878 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/gerador-plano-estudos-flashcards/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/spaced-study-flashcards-v1.0.0) |
+| [`weekly-kpi-executive-report`](./skills/weekly-kpi-executive-report/) | Negócios e Operações | Nível 1 — `TEXTO-PURO` | 78 / 1.956 tokens (Leve / Moderada) | `v1.0.0` | [Ficha](https://mxmasters.com.br/skill/relatorio-semanal-executivo-kpis/) · [Release](https://github.com/rickbauch/mxmasters-skills/releases/tag/weekly-kpi-executive-report-v1.0.0) |
 
 ---
 
@@ -121,7 +122,11 @@ mxmasters-skills/
     │   ├── SKILL.md
     │   ├── LICENSE
     │   └── README.md
-    └── spaced-study-flashcards/
+    ├── spaced-study-flashcards/
+    │   ├── SKILL.md
+    │   ├── LICENSE
+    │   └── README.md
+    └── weekly-kpi-executive-report/
         ├── SKILL.md
         ├── LICENSE
         └── README.md
